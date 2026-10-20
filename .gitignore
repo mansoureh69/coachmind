@@ -1,0 +1,95 @@
+# Local secrets (commit only sanitized examples/templates)
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.template
+!.env.*.template
+*.pem
+*.key
+*.pfx
+*.p12
+secrets.json
+appsettings.Local.json
+appsettings.*.Local.json
+.clerk/
+.aws/
+
+# JavaScript dependencies and package-manager caches
+node_modules/
+.npm/
+.pnpm-store/
+.pnp.*
+.yarn/*
+!.yarn/patches/
+!.yarn/plugins/
+!.yarn/releases/
+!.yarn/versions/
+
+# Next.js, TypeScript, and deployment output
+.next/
+out/
+dist/
+build/
+.turbo/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# .NET build, restore, and publish output
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+packages/
+*.nupkg
+*.snupkg
+*.pubxml.user
+
+# Test, coverage, and browser automation output
+[Tt]est[Rr]esults/
+coverage/
+.nyc_output/
+playwright-report/
+playwright/.auth/
+test-results/
+blob-report/
+*.trx
+*.coverage
+*.coveragexml
+
+# IDE and per-user workspace state
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.iml
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Logs and temporary local tooling
+*.log
+logs/
+.cache/
+.tooling/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS-generated files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
